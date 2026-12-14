@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="app_photos/kavachpay_banner.png" alt="KavachPay Logo" width="320" />
+  <img src="app_photos/kavachpay_logo_only.png" alt="KavachPay Logo" width="210" />
 </p>
 
 <h1 align="center">KavachPay — On-Device UPI Pre-Payment Firewall</h1>
