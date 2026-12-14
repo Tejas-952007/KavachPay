@@ -52,9 +52,9 @@ KavachPay sits **in front of** your payment app as an air-gapped **Pre-Payment F
 
 ## 📱 App Screenshots (`app_photos/`)
 
-| Scanner & Live Pipeline | Risk Verdict & Gauge | Local Ledger & Shield |
-| :---: | :---: | :---: |
-| ![Scanner](app_photos/1_scanner.png) | ![Verdict](app_photos/2_verdict.png) | ![Shield](app_photos/3_shield.png) |
+| Scanner & Live Pipeline | Risk Verdict & Gauge | Safe & Caution Alerts | Shield & Audio Settings |
+| :---: | :---: | :---: | :---: |
+| ![Scanner](app_photos/Pasted%20image.png) | ![Verdict](app_photos/Pasted%20image%20(2).png) | ![Alerts](app_photos/Pasted%20image%20(3).png) | ![Shield](app_photos/Pasted%20image%20(4).png) |
 
 ---
 
