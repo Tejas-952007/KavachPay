@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo_kavachpay.png" alt="KavachPay Logo" width="150" />
+  <img src="logo_kavachpay.png" alt="KavachPay Logo" width="320" />
 </p>
 
 <h1 align="center">KavachPay — On-Device UPI Pre-Payment Firewall</h1>
@@ -54,7 +54,7 @@ KavachPay sits **in front of** your payment app as an air-gapped **Pre-Payment F
 
 | Scanner & Live Pipeline | Risk Verdict & Gauge | Safe & Caution Alerts | Shield & Audio Settings |
 | :---: | :---: | :---: | :---: |
-| ![Scanner](app_photos/Pasted%20image.png) | ![Verdict](app_photos/Pasted%20image%20(2).png) | ![Alerts](app_photos/Pasted%20image%20(3).png) | ![Shield](app_photos/Pasted%20image%20(4).png) |
+| <img src="app_photos/screen_1.png" width="190" /> | <img src="app_photos/screen_2.png" width="190" /> | <img src="app_photos/screen_3.png" width="190" /> | <img src="app_photos/screen_4.png" width="190" /> |
 
 ---
 
