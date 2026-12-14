@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield Outline -->
+    <path
+        android:fillColor="#160F2E"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:pathData="M54,22 L79,32 L79,53 C79,68 68,80 54,86 C40,80 29,68 29,53 L29,32 Z" />
+    <!-- Stylized K inside Shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,39 L48,39 L48,68 L42,68 Z" />
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M48,53 L64,39 L70,39 L53,54 L70,68 L63,68 L48,55 Z" />
+</vector>

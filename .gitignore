@@ -1,0 +1,17 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python ML venv & temp audio
+ml/.venv/
+ml/tmp_audio/
+__pycache__/
+*.pyc
